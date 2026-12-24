@@ -58,7 +58,7 @@ Nest growth uses a sequence of connected galleries, paid for by worker labor. It
 
 ## Tested build
 
-The release JAR ran in a Minecraft 26.4.1 dedicated GameTest server with Fabric Loader 0.20.1. A 1,400-tick trial at colony pace 6 checked the commands, three species, mob-griefing control, excavation, worker emergence, food transport after the chambers opened and combat. The three colonies dug 5,314 blocks and recorded 39 food deliveries between them. The same colony code also ran in an isolated Fabric client. A save and reload preserved the queens, their reserves and their nest progress. Results vary with terrain, food and contact with rivals.
+The release JAR ran in a Minecraft 26.4.1 dedicated GameTest server with Fabric Loader 0.20.1. A 1,400-tick trial at colony pace 6 checked the commands, three species, mob-griefing control, excavation, worker emergence, food transport after the chambers opened and combat. In the final trial the three colonies dug 4,901 blocks and recorded 34 food deliveries between them. In a separate check with two simulated survival players at one nest, the player who offered sugar kept all 20 health points while the other fell to 8. Trust applies only to the colony you feed. The same colony code also ran in an isolated Fabric client. A save and reload preserved the queens, their reserves and their nest progress. Results vary with terrain, food and contact with rivals.
 
 The custom entity has no migration rule for other versions of Minecraft. The log can show `No data fixer registered for undercrown:ant` on startup. Keep a world backup before changing versions.
 
