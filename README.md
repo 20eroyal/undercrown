@@ -17,13 +17,31 @@ Drop a stack of sugar between two hills. Watch the first scouts carry it home, t
 3. From the release's **Assets**, put the Undercrown **.jar** in that profile's `mods` folder. Leave the JAR intact. The automatically generated source archives do not install the mod. No separate Fabric API or resource pack is required.
 4. For multiplayer, install the same JAR on the Fabric server and every client. Restart and join normally. Bedrock and vanilla clients are unsupported.
 
-## Follow a first dig in 1.3
+## Follow a first dig
 
 Stand on flat grass over deep soil. Run `/ants wild off`, `/ants scale 25`, `/ants pace 1` and `/ants found fire`. Look 11 blocks south of the founding spot. Follow the first worker as she breaks the surface, carries a brown clod back toward the colony and places it on the mound. Keep the staircase clear. For a central crater try `/ants found garden` on another clear site.
 
 The queen schedules work. Workers approach exposed blocks, turn, bite and break them within 3.7 blocks with a clear line of sight. Each successful excavation produces one unit of material. Air, protected blocks and failed attempts give nothing. Early trips can go directly from the cut to the hill. Deeper crews carry batches and pool material in a shared reserve. The transfer between work crews is abstracted. Builders spend one unit per block, with a placement range of 2½ blocks and checks for support, sight and occupied space. Soil and ordinary rock are processed into the hill's mix of earthy blocks. A worker killed in transit can lose its load.
 
-Use `/ants atlas` to check the reserve, direct placements and room coordinates. In a **new** nest, follow the stairs down eight blocks to the junction. The queen settles beyond a bend to the north. The west passage turns south to the nursery and the east passage leads to food stores. Solid walls divide the rooms. As workers mature, the colony can add side chambers, lower floors and tunnels to other mounds. Older colonies keep their existing plan and use the new worker mechanics for remaining work.
+Use `/ants atlas` to check the reserve, direct placements and room coordinates. In a **new** nest, follow the stairs down eight blocks to the junction. The queen settles beyond a bend to the north. The west passage turns south to the nursery and the east passage leads to food stores. Solid walls divide the rooms. As workers mature, the colony can add side chambers, lower floors and tunnels to other mounds. Colonies from before 1.3 keep their existing plan and use the new worker mechanics for remaining work.
+
+## Explore the lower chambers in 1.4
+
+A thriving colony can excavate **320 more chambers** beneath its original nest. Follow the stair from the east passage down to the first galleries. The workers widen narrow connecting tunnels into rooms, cut cross passages and dig a turning stair to the next floor. There are 40 sites per floor, starting 16 blocks below the founding point and ending 72 blocks down. The lower network extends roughly 22 blocks west, 66 east, 15 north and 53 south. The mound scale setting leaves this footprint unchanged.
+
+| Room | Sites across eight floors | What to look for |
+| --- | ---: | --- |
+| Nursery | 160 | A share of new eggs goes to completed nurseries. Empty rooms wait for demand. |
+| Pantry | 107 | Food piles indicate the colony's pooled reserves. Aphid tenders carry honeydew to a nearby pantry. |
+| Aphid farm | 53 | Green root aphids produce gold droplets. A worker approaches, touches the aphid and carries the droplet away. |
+
+A small farm also opens beside the original nest, eight blocks down. The game models root aphids on suitable earth or rock. Each farm can hold three insects. Tending a productive pair can expand the herd, and the colony can spend sugar to restock a depleted deep farm. Garden ants collect honeydew faster and get more sugar per delivery. **Keep supplying protein** for the brood.
+
+A young worker emerges from her pupa at half size. She grows in the nursery for 1,800 colony ticks before taking jobs. That's **90 seconds** at normal speed and 20 server ticks per second. At `/ants pace 12` the same transition takes about 7½ seconds.
+
+Use `/ants atlas` for the total rooms opened, harvests and deliveries. Use `/ants rooms` for the nearest deep nursery, pantry and aphid chamber, plus the newest completed room. Visit in spectator mode to see the cross passages without damaging a wall.
+
+All three species can use this system. The first galleries need a growing workforce. A full network also needs food, dry excavatable ground, loaded chunks and time. Workers can miss a site or get stuck at obstacles. Only rooms with an open center and a supporting floor count. Roles describe a room's use over the colony's lifetime. Many rooms can be vacant at once. Use a newly founded colony to see everything. Older layouts from before 1.3 stay on their original plans.
 
 ## Grow a network
 
@@ -34,7 +52,7 @@ For a full-size network, start in a deep, open plain with roughly 280 × 280 blo
 1. Run `/ants wild off` to avoid competitors, then stand on level grass and use `/ants found garden`. The mound will rise around the entrance 11 blocks south of your starting spot.
 2. Bring sugar and meat, grow flowers nearby and watch the nursery. Try `/ants pace 4` to speed up a demonstration. Food shortages, nearby rivals, world height and obstacles can limit growth. Keep clear patches of at least 5 × 5 blocks available for new sites. At full size, a garden colony looks for sites roughly 88 blocks east or west and 88 blocks north or south of the queen. For fire ants, allow about 98 blocks in each direction. Dense carpets of flowers can prevent settlement.
 3. Run `/ants atlas` to find the main crater, connected hills and delivery counts. Visit the queen eight blocks underground. Follow a side tunnel off the main junction to a distant chamber and up its ramp.
-4. For smaller grounds, use `/ants scale 25` **before founding** a colony. Even at 25%, leave roughly 120 × 120 blocks of open ground for outposts. Use `/ants growth off` to suspend new links and raised mounds. The original underground rooms can still be dug.
+4. For smaller grounds, use `/ants scale 25` **before founding** a colony. Even at 25%, leave roughly 120 × 120 blocks of open ground for outposts. Use `/ants growth off` to suspend deep expansion, new links and raised mounds. The original underground rooms can still be dug.
 
 ### Three neighboring rivals
 
@@ -54,9 +72,10 @@ Approach with sugar, honeycomb, sweet berries, an apple, raw chicken, beef, pork
 | Command | Who can use it | Effect |
 | --- | --- | --- |
 | `/ants` or `/ants info` | Everyone | Nearby queens, workers, brood, food, excavated blocks, deliveries and kills |
-| `/ants atlas` | Everyone | Loaded colonies within 180 blocks, room and hill coordinates, excavation, reserve, direct placements and return trips |
+| `/ants atlas` | Everyone | Loaded colonies within 180 blocks, room and hill coordinates, excavation, reserve, direct placements and return trips, room counts and honeydew deliveries |
+| `/ants rooms` | Everyone | Nearest deep chambers of each kind and the most recently completed room |
 | `/ants scale 20` to `/ants scale 100` | Host or operator | Set the size of future fire and garden hills in this dimension |
-| `/ants growth off` or `/ants growth on` | Host or operator | Pause or resume surface building and outpost construction |
+| `/ants growth off` or `/ants growth on` | Host or operator | Pause or resume surface building, deep expansion and outpost construction |
 | `/ants found fire`, `garden` or `bullet` | Host or operator | Start one colony where you stand |
 | `/ants pace 1` to `/ants pace 12` | Host or operator | Change growth, upkeep and construction speed in the current dimension |
 | `/ants wild off` or `/ants wild on` | Host or operator | Toggle new wild colonies in the Overworld. Existing colonies continue |
@@ -66,7 +85,7 @@ Approach with sugar, honeycomb, sweet berries, an apple, raw chicken, beef, pork
 
 **Red imported fire ant · *Solenopsis invicta*.** Workers vary in size and recruit aggressively. A rounded mound covers the nest. Side galleries lead away from it, avoiding a central opening at the summit. We model the single-queen social form. [EFSA species review](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7998) · [Texas A&M fire ant FAQ](https://fireant.tamu.edu/manage/faq/)
 
-**Black garden ant · *Lasius niger*.** Similar-sized workers spend early adulthood around brood. Foragers remember a rewarding patch for longer and recruit more nestmates to it. Flowers and trees stand in for sugar sources including nectar and aphid honeydew. [Nest excavation research](https://pmc.ncbi.nlm.nih.gov/articles/PMC2982035/) · [Recruitment experiments](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0044501)
+**Black garden ant · *Lasius niger*.** Similar-sized workers spend early adulthood around brood. Foragers remember a rewarding patch for longer and recruit more nestmates to it. Workers also collect honeydew from farmed root aphids. [Nest excavation research](https://pmc.ncbi.nlm.nih.gov/articles/PMC2982035/) · [Recruitment experiments](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0044501)
 
 **Bullet ant · *Paraponera clavata*.** Larger, slower workers seek tree bases and deliver powerful strikes. Natural founders favor sites near trees. The game approximates arboreal foraging at ground level. [Field study of tree-base nests and canopy foraging](https://pmc.ncbi.nlm.nih.gov/articles/PMC1615241/)
 
@@ -82,15 +101,28 @@ The model uses a two-block worker for a representative 5 mm animal. This makes 1
 
 Researchers have documented [tunnels between neighboring fire ant nests](https://pmc.ncbi.nlm.nih.gov/articles/PMC12387039/). In Undercrown, all three species can build up to four smaller hills that share one queen. The four-branch pattern, staircases, exact opening shapes and shared delivery system are game mechanics. Only the large fire and garden mounds use the field-based proportions above.
 
+**Root aphids.** The underground farms draw on observations of yellow meadow ants (*Lasius flavus*) tending aphids on roots. [Root aphid husbandry study](https://link.springer.com/article/10.1186/1471-2148-12-106). Giving all three giant species similar herds, allowing rock to support them and making workers grow after emergence are game mechanics.
+
 ### What the simulation simplifies
 
 These species meet in a fictional shared habitat. Giant bodies, hunting livestock, carrying food from fallen enemies back to the colony, and coordinated territorial raids are game mechanics. Ants can kill a player but do not abduct them. A kill can become a visible food parcel carried home. The prey itself does not ride on the worker.
 
 Each queen starts with a small first workforce and founding reserves. Workers share sugar and protein. Protein supports egg laying and larval growth. The colony pays upkeep and can starve. Successful brood pass through egg, larva and pupa before joining the workforce. Queens and workers are actual entities. Food piles represent pooled reserves. Foraging also abstracts tiny prey and nectar, so workers can return with food without consuming a flower.
 
-Workers follow a set of excavation plans. The principal levels are 8 and 16 blocks down. When material runs low, large fire and garden colonies can open additional galleries as deep as 101 blocks below the founding site where terrain allows. A few dozen adults do all the work. Construction can slow down or stop if food, accessible building sites or material run out. Trail memory stores a destination and fades. It does not simulate individual pheromone molecules. Caves, water, steep slopes and obstructions can interrupt paths. Activity depends on loaded, ticking chunks. Use open ground for best results.
+Workers follow a set of excavation plans. The first levels are 8 and 16 blocks down. Eight deep floors can extend the nest to a depth of 72 blocks. When material runs low, large fire and garden colonies can open additional galleries as deep as 101 blocks below the founding site where terrain allows. A limited workforce tends the active rooms. Construction can slow down or stop if food, accessible building sites or material run out. Trail memory stores a destination and fades. It does not simulate individual pheromone molecules. Caves, water, steep slopes and obstructions can interrupt paths. Activity depends on loaded, ticking chunks. Use open ground for best results.
 
 ## Tests in Minecraft
+
+### Version 1.4
+
+These controlled tests used Minecraft Java 26.4.1 with Fabric Loader 0.20.1. The GameTest worlds used deep dirt, forced chunks, supplemental food and a 25% mound setting. Tests accelerated the colony clock to 12× after the opening section.
+
+- **Black garden ants** excavated 39,680 blocks in 50,103 server ticks. A search from the original junction traced continuous floors, steps and two blocks of headroom to **all 320 deep room centers**. All 53 deep farms held aphids, and all 107 pantries contained food piles. There were 146 aphids across the whole nest. Workers made 843 harvests and delivered 827 loads of honeydew. All four satellite tunnels were also walkable.
+- Every tick, the test matched removed blocks to workers in reach and checked the soil balance. At the end, 9,144 units were built into hills, 30,534 were in reserve and two were in transit. Removing the workers prevented digging. Turning off mob griefing stopped digging and building.
+- **Bullet ants** raised a worker from half to full size over 1,800 ticks at the default pace. After acceleration the colony finished 12 deep rooms and delivered seven loads of honeydew.
+- **Red fire ants** resumed a saved colony in an isolated client. The colony grew from 45 to 60 deep rooms and its honeydew deliveries rose from 131 to 197.
+
+The tests show what a supplied colony can build on clear ground. Caves, ores, water, competing colonies and unloaded areas can reduce the total in a survival world.
 
 ### Version 1.3
 
