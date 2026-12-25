@@ -17,7 +17,17 @@ Drop a stack of sugar between two hills. Watch the first scouts carry it home, t
 3. From the release's **Assets**, put the Undercrown **.jar** in that profile's `mods` folder. Leave the JAR intact. The automatically generated source archives do not install the mod. No separate Fabric API or resource pack is required.
 4. For multiplayer, install the same JAR on the Fabric server and every client. Restart and join normally. Bedrock and vanilla clients are unsupported.
 
-## Grow a network in 1.1
+## Watch the builders in 1.2
+
+**Workers now build the hills.** Watch a worker gather a brown clod in its jaws, move within reach and put down one block. Builders work on both the main hill and its connected outposts. An interrupted job can pass to another worker.
+
+To watch up close, stand on level grass over deep soil, run `/ants scale 25` and then `/ants found fire`. Look a few blocks north as the first chamber opens. Leave the pace at 1 to see each pickup. Use `/ants atlas` to track progress. A hill can take much longer to finish now, especially at full scale. Obstacles can leave gaps.
+
+The soil supply is renewable. Gathering a clod leaves the source block intact. Excavation still changes the terrain and uses shared labor. The colony can starve, so keep it supplied.
+
+Each surface block needs a living worker with a clod, a clear path to the target and support underfoot or on a nearby wall. The worker must be within 2½ blocks. Workers avoid occupied spaces. They may leave a site unfinished after repeated failed attempts. The queen still coordinates the shape of each hill. Use a smaller scale for a short play session.
+
+## Grow a network
 
 **Replace the previous JAR** on the server and each client. Newly founded colonies start at 100% scale. The mod gives queens from 1.0 a conservative 20% setting on first load. Their colonies can still alter nearby terrain.
 
@@ -35,7 +45,7 @@ For a quick demonstration, choose an open area of deep, level grassland. Stand o
 - Run `/ants found fire`. Move about 30 blocks east and use `/ants found garden`. Settle a third queen near a tree with `/ants found bullet`.
 - Run `/ants pace 4` to watch the first generation develop. Place flowers near the meadow and toss sugar and raw chicken onto the ground between the colonies. Watch for amber and red loads in the workers' jaws.
 - Use `/ants info` to compare nearby queens. Switch to Spectator mode with cheats enabled to follow the entrance ramp about eight blocks down. Look west for brood and east for stores. Larger colonies open another tier below. Close rivals limit each other’s surface growth.
-- Restore `/ants pace 1` for ordinary play. At faster settings the colony consumes reserves faster, while walking and combat keep their usual speed.
+- Restore `/ants pace 1` for ordinary play. At faster settings the colony consumes reserves faster, and builders work faster. Combat keeps its usual speed.
 
 Without commands, spend time in the Overworld near open ground. About once per minute the mod looks for an eligible site 36–67 blocks from a non-spectator player. Founding requires mob spawning and mob griefing. It can take several attempts. Four nearby queens stop further wild founding around that player.
 
@@ -82,7 +92,15 @@ Each queen starts with a small first workforce and founding reserves. Workers sh
 
 Nest growth uses a sequence of connected galleries, paid for by worker labor. It is bounded to about 19 blocks below the founding site and a few dozen active ants per colony. Trail memory stores a destination and fades. It does not simulate individual pheromone molecules. Caves, water, steep slopes and obstructions can interrupt paths. Activity depends on loaded, ticking chunks. Use open ground for best results.
 
-## Tested build
+## Tests in Minecraft
+
+### Version 1.2
+
+- A garden colony at 25% scale reached a 30-block summit and raised four satellite mounds. The dedicated server test matched all 11,764 surface blocks to individual workers within reach, tracked carried soil and verified that a second worker finished a job after the first was removed. We checked a clear central shaft and walked the four routes programmatically. The test used loaded chunks, extra food and pace 5.
+- The three-species trial included excavation, hunting or combat, food delivery, brood development, and player interactions with two simulated survival players. In a separate client world, a fire colony reloaded with all 933 existing placements and continued to 1,053.
+- The full-size measurements below are from version 1.1. The new worker system takes longer, and actual coverage varies with accessible terrain.
+
+### Version 1.1
 
 We ran the release on Minecraft Java 26.4.1 with Fabric Loader 0.20.1. These are individual trials in controlled worlds.
 
