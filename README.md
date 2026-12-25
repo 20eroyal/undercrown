@@ -10,22 +10,20 @@ Drop a stack of sugar between two hills. Watch the first scouts carry it home, t
 
 ## Before you play
 
-**Start in a new world or make a backup.** Wild founding is on by default. Ants remove soil and ordinary stone, add dirt to hills and attack unnamed, unleashed chickens and rabbits. Excavation changes the world permanently. Built structures made from diggable materials and nearby farms can be affected. There is no claim protection. Removing the mod will not restore blocks. Full-size networks can add hundreds of thousands of blocks and increase server load.
+**Start in a new world or make a backup.** Wild founding is on by default. Ants remove soil and ordinary stone, add dirt to hills and attack unnamed, unleashed chickens and rabbits. Excavation changes the world permanently. Built structures made from diggable materials and nearby farms can be affected. There is no claim protection. Removing the mod will not restore blocks. Later galleries can reach 101 blocks down. Full-size networks can add hundreds of thousands of blocks and increase server load.
 
 1. Install Minecraft **Java Edition 26.4.1** and run it once. Use Java 25.
 2. Install **Fabric Loader 0.20.1** for that version. Select the Fabric profile.
 3. From the release's **Assets**, put the Undercrown **.jar** in that profile's `mods` folder. Leave the JAR intact. The automatically generated source archives do not install the mod. No separate Fabric API or resource pack is required.
 4. For multiplayer, install the same JAR on the Fabric server and every client. Restart and join normally. Bedrock and vanilla clients are unsupported.
 
-## Watch the builders in 1.2
+## Follow a first dig in 1.3
 
-**Workers now build the hills.** Watch a worker gather a brown clod in its jaws, move within reach and put down one block. Builders work on both the main hill and its connected outposts. An interrupted job can pass to another worker.
+Stand on flat grass over deep soil. Run `/ants wild off`, `/ants scale 25`, `/ants pace 1` and `/ants found fire`. Look 11 blocks south of the founding spot. Follow the first worker as she breaks the surface, carries a brown clod back toward the colony and places it on the mound. Keep the staircase clear. For a central crater try `/ants found garden` on another clear site.
 
-To watch up close, stand on level grass over deep soil, run `/ants scale 25` and then `/ants found fire`. Look a few blocks north as the first chamber opens. Leave the pace at 1 to see each pickup. Use `/ants atlas` to track progress. A hill can take much longer to finish now, especially at full scale. Obstacles can leave gaps.
+The queen schedules work. Workers approach exposed blocks, turn, bite and break them within 3.7 blocks with a clear line of sight. Each successful excavation produces one unit of material. Air, protected blocks and failed attempts give nothing. Early trips can go directly from the cut to the hill. Deeper crews carry batches and pool material in a shared reserve. The transfer between work crews is abstracted. Builders spend one unit per block, with a placement range of 2½ blocks and checks for support, sight and occupied space. Soil and ordinary rock are processed into the hill's mix of earthy blocks. A worker killed in transit can lose its load.
 
-The soil supply is renewable. Gathering a clod leaves the source block intact. Excavation still changes the terrain and uses shared labor. The colony can starve, so keep it supplied.
-
-Each surface block needs a living worker with a clod, a clear path to the target and support underfoot or on a nearby wall. The worker must be within 2½ blocks. Workers avoid occupied spaces. They may leave a site unfinished after repeated failed attempts. The queen still coordinates the shape of each hill. Use a smaller scale for a short play session.
+Use `/ants atlas` to check the reserve, direct placements and room coordinates. In a **new** nest, follow the stairs down eight blocks to the junction. The queen settles beyond a bend to the north. The west passage turns south to the nursery and the east passage leads to food stores. Solid walls divide the rooms. As workers mature, the colony can add side chambers, lower floors and tunnels to other mounds. Older colonies keep their existing plan and use the new worker mechanics for remaining work.
 
 ## Grow a network
 
@@ -35,12 +33,12 @@ For a full-size network, start in a deep, open plain with roughly 280 × 280 blo
 
 1. Run `/ants wild off` to avoid competitors, then stand on level grass and use `/ants found garden`. The mound will rise around the entrance 11 blocks south of your starting spot.
 2. Bring sugar and meat, grow flowers nearby and watch the nursery. Try `/ants pace 4` to speed up a demonstration. Food shortages, nearby rivals, world height and obstacles can limit growth. Keep clear patches of at least 5 × 5 blocks available for new sites. At full size, a garden colony looks for sites roughly 88 blocks east or west and 88 blocks north or south of the queen. For fire ants, allow about 98 blocks in each direction. Dense carpets of flowers can prevent settlement.
-3. Run `/ants atlas` to find the main crater, connected hills and delivery counts. Visit the queen eight blocks underground. Follow a branch from the nursery or pantry to a distant chamber and up its ramp.
+3. Run `/ants atlas` to find the main crater, connected hills and delivery counts. Visit the queen eight blocks underground. Follow a side tunnel off the main junction to a distant chamber and up its ramp.
 4. For smaller grounds, use `/ants scale 25` **before founding** a colony. Even at 25%, leave roughly 120 × 120 blocks of open ground for outposts. Use `/ants growth off` to suspend new links and raised mounds. The original underground rooms can still be dug.
 
 ### Three neighboring rivals
 
-For a quick demonstration, choose an open area of deep, level grassland. Stand on a clear 5 × 5 patch above at least nine layers of soil or ordinary stone. Use a wider buffer around anything you care about.
+For a quick demonstration, choose an open area of deep, level grassland. Stand on a clear 5 × 5 patch above at least 17 layers of soil or ordinary stone. Use a wider buffer around anything you care about.
 
 - Run `/ants found fire`. Move about 30 blocks east and use `/ants found garden`. Settle a third queen near a tree with `/ants found bullet`.
 - Run `/ants pace 4` to watch the first generation develop. Place flowers near the meadow and toss sugar and raw chicken onto the ground between the colonies. Watch for amber and red loads in the workers' jaws.
@@ -56,7 +54,7 @@ Approach with sugar, honeycomb, sweet berries, an apple, raw chicken, beef, pork
 | Command | Who can use it | Effect |
 | --- | --- | --- |
 | `/ants` or `/ants info` | Everyone | Nearby queens, workers, brood, food, excavated blocks, deliveries and kills |
-| `/ants atlas` | Everyone | Loaded colonies within 180 blocks, mound heights, outpost coordinates and return trips |
+| `/ants atlas` | Everyone | Loaded colonies within 180 blocks, room and hill coordinates, excavation, reserve, direct placements and return trips |
 | `/ants scale 20` to `/ants scale 100` | Host or operator | Set the size of future fire and garden hills in this dimension |
 | `/ants growth off` or `/ants growth on` | Host or operator | Pause or resume surface building and outpost construction |
 | `/ants found fire`, `garden` or `bullet` | Host or operator | Start one colony where you stand |
@@ -90,9 +88,24 @@ These species meet in a fictional shared habitat. Giant bodies, hunting livestoc
 
 Each queen starts with a small first workforce and founding reserves. Workers share sugar and protein. Protein supports egg laying and larval growth. The colony pays upkeep and can starve. Successful brood pass through egg, larva and pupa before joining the workforce. Queens and workers are actual entities. Food piles represent pooled reserves. Foraging also abstracts tiny prey and nectar, so workers can return with food without consuming a flower.
 
-Nest growth uses a sequence of connected galleries, paid for by worker labor. It is bounded to about 19 blocks below the founding site and a few dozen active ants per colony. Trail memory stores a destination and fades. It does not simulate individual pheromone molecules. Caves, water, steep slopes and obstructions can interrupt paths. Activity depends on loaded, ticking chunks. Use open ground for best results.
+Workers follow a set of excavation plans. The principal levels are 8 and 16 blocks down. When material runs low, large fire and garden colonies can open additional galleries as deep as 101 blocks below the founding site where terrain allows. A few dozen adults do all the work. Construction can slow down or stop if food, accessible building sites or material run out. Trail memory stores a destination and fades. It does not simulate individual pheromone molecules. Caves, water, steep slopes and obstructions can interrupt paths. Activity depends on loaded, ticking chunks. Use open ground for best results.
 
 ## Tests in Minecraft
+
+### Version 1.3
+
+A dedicated Minecraft 26.4.1 test server ran each species separately on level grass over deep dirt. These runs used loaded chunks, extra food and a 25% mound setting, starting at pace 1 and then accelerating to pace 9. The bullet trial credited 36 extra deliveries to reach the outpost thresholds sooner. Each row is a snapshot when that test ended.
+
+| Colony | Excavated | Placed | In reserve | Carried |
+| --- | ---: | ---: | ---: | ---: |
+| Red fire | 4,204 | 1,481 | 2,716 | 7 |
+| Black garden | 4,900 | 4,670 | 216 | 14 |
+| Bullet | 3,983 | 601 | 3,369 | 13 |
+
+- Each tick, the test matched removals and placements to workers in reach. The soil totals balanced throughout. A queen without workers left the ground intact. Disabling mob griefing stopped both operations.
+- A path search found walkable floor routes from the junction to the queen, nursery, stores and four satellite chambers for each species. We checked the walls between rooms, brood and food positions, and the adult queen's location. Garden workers opened deeper galleries as soil ran low.
+- A separate Fabric client reopened a 1.3 test world with 925 excavations and 590 placements. The queen, room positions and block counts persisted, and work resumed.
+- These runs tested working routes and material accounting. Full-size coverage in this version remains unverified.
 
 ### Version 1.2
 
